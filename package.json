@@ -1,0 +1,19 @@
+{
+  "name": "muhammad-anas-fullstack-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "setup": "npm --prefix client ci && npm --prefix server ci",
+    "build": "npm --prefix client run build && npm --prefix server run build",
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "check:mail": "npm --prefix server run check:mail",
+    "start": "npm --prefix server start",
+    "test:e2e": "npm --prefix client run test:e2e"
+  }
+}
